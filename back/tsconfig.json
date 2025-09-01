@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    /* --- Basic Options --- */
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+
+    //CommonJS
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+
+    // This is CRUCIAL for CommonJS. It allows you to `import` modules that use `export default`.
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* --- Strict Type-Checking --- */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+
+    /* --- Debugging & Build --- */
+    "inlineSourceMap": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+
+    "skipLibCheck": true
+  },
+  // This special block provides configuration directly to ts-node.
+  // It's a "belt-and-suspenders" approach to ensure it behaves as we expect.
+  "ts-node": {
+    // This tells ts-node to use the CommonJS module system, overriding any other inference.
+    "compilerOptions": {
+      "module": "CommonJS"
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}

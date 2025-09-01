@@ -1,0 +1,5 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Debug Current File (ts-node)" type="NodeJSConfigurationType" node-parameters="--require ts-node/register --enable-source-maps" path-to-js-file="$FilePath$" working-dir="$PROJECT_DIR$">
+    <method v="2" />
+  </configuration>
+</component>
